@@ -1,0 +1,8 @@
+{
+  "en": {
+    "overviewText": "This web application helps vegetable growers keep the history of their fields in one place. Register each field and choose its province and exact location on the map, then record every activity: sowing, watering, fertilizing, weeding, pest control and harvest, together with the crop, quantity and cost. The map on this page shows the provinces where you have registered fields. Click a province to see its fields and their latest activity. The History page lets you filter and search all entries, and the Report page summarizes harvest and cost by field and crop and exports the data to CSV. All data is stored in your browser, so you can use the application without any server."
+  },
+  "mn": {
+    "overviewText": "Энэхүү вэб програм нь ногоо тариалагчдад талбайныхаа түүхийг нэг дор хөтлөхөд туслана. Талбай бүрийг бүртгээд аймаг болон газрын зураг дээрх яг байршлыг нь сонгоод, тарилт, усалгаа, бордоо, хогийн ургамал авалт, хортон устгал, хураалт зэрэг ажил бүрийг ургамал, хэмжээ, зардлын хамт тэмдэглэнэ. Энэ хуудасны газрын зураг дээр таны талбай бүртгэлтэй аймгууд тодорч харагдана. Аймаг дээр дарж тухайн аймгийн талбайнууд болон сүүлийн ажлыг харна уу. Түүх хуудаснаас бүх бүртгэлийг шүүж, хайх боломжтой бөгөөд Тайлан хуудас ургац, зардлыг талбай, ургамлаар нэгтгэж CSV болгон татаж авна. Бүх өгөгдөл таны хөтөч дээр хадгалагддаг тул сервергүйгээр ашиглаж болно."
+  }
+}

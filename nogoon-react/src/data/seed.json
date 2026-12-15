@@ -1,0 +1,127 @@
+{
+  "fields": [
+    {
+      "id": "f1",
+      "name": "Урд талбай",
+      "location": "Улаанбаатар орчим",
+      "area": 600,
+      "soil": "Хүрэн хөрс",
+      "notes": "Усалгааны худагт ойрхон",
+      "lat": 47.9184,
+      "lng": 106.9177,
+      "province": "Ulaanbaatar"
+    },
+    {
+      "id": "f2",
+      "name": "Хойд талбай",
+      "location": "Улаанбаатар орчим",
+      "area": 400,
+      "soil": "Шаварлаг",
+      "notes": "",
+      "lat": 47.9235,
+      "lng": 106.9262,
+      "province": "Ulaanbaatar"
+    },
+    {
+      "id": "f3",
+      "name": "Сэлэнгийн талбай",
+      "province": "Selenge",
+      "location": "Сүхбаатар орчим",
+      "area": 800,
+      "soil": "Хар хөрс",
+      "notes": "",
+      "lat": 50.2306,
+      "lng": 106.2078
+    }
+  ],
+  "logs": [
+    {
+      "id": "l1",
+      "date": "2026-05-10",
+      "fieldId": "f1",
+      "type": "sowing",
+      "crop": "Төмс",
+      "quantity": 120,
+      "unit": "kg",
+      "cost": 180000,
+      "notes": "Үрийн төмс"
+    },
+    {
+      "id": "l2",
+      "date": "2026-05-25",
+      "fieldId": "f1",
+      "type": "watering",
+      "crop": "Төмс",
+      "quantity": 0,
+      "unit": "l",
+      "cost": 0,
+      "notes": "Дусаалгын усалгаа"
+    },
+    {
+      "id": "l3",
+      "date": "2026-06-12",
+      "fieldId": "f1",
+      "type": "fertilizing",
+      "crop": "Төмс",
+      "quantity": 20,
+      "unit": "kg",
+      "cost": 45000,
+      "notes": "Органик бордоо"
+    },
+    {
+      "id": "l4",
+      "date": "2026-05-15",
+      "fieldId": "f2",
+      "type": "sowing",
+      "crop": "Лууван",
+      "quantity": 500,
+      "unit": "g",
+      "cost": 30000,
+      "notes": ""
+    },
+    {
+      "id": "l5",
+      "date": "2026-06-20",
+      "fieldId": "f2",
+      "type": "weeding",
+      "crop": "Лууван",
+      "quantity": 0,
+      "unit": "kg",
+      "cost": 0,
+      "notes": "Гараар"
+    },
+    {
+      "id": "l6",
+      "date": "2026-09-18",
+      "fieldId": "f1",
+      "type": "harvest",
+      "crop": "Төмс",
+      "quantity": 1450,
+      "unit": "kg",
+      "cost": 0,
+      "notes": "Сайн ургац"
+    },
+    {
+      "id": "l7",
+      "date": "2026-09-25",
+      "fieldId": "f2",
+      "type": "harvest",
+      "crop": "Лууван",
+      "quantity": 620,
+      "unit": "kg",
+      "cost": 0,
+      "notes": ""
+    },
+    {
+      "id": "l8",
+      "date": "2026-05-20",
+      "fieldId": "f3",
+      "type": "sowing",
+      "crop": "Байцаа",
+      "quantity": 300,
+      "unit": "g",
+      "cost": 60000,
+      "notes": "Үрсэлгээ"
+    }
+  ]
+}
